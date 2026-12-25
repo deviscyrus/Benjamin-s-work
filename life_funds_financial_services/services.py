@@ -47,13 +47,18 @@ def get_next_due_installment(loan_id):
 
 
 def process_payment(loan_id, amount, payment_method, notes=None):
+    with db.transaction():
+        return _process_payment(loan_id, amount, payment_method, notes)
+
+
+def _process_payment(loan_id, amount, payment_method, notes=None):
     if amount <= 0:
         raise ValueError("Payment amount must be greater than zero.")
     if payment_method not in PAYMENT_METHODS:
         raise ValueError(f"Invalid payment method. Choose from: {', '.join(PAYMENT_METHODS)}")
 
     db.mark_late_installments()
-    loan = db.get_loan_by_id(loan_id)
+    loan = db.get_loan_by_id(loan_id, for_update=True)
     if not loan:
         raise ValueError("Loan not found.")
     if loan["status"] != "Active":
