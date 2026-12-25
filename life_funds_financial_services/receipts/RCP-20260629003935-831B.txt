@@ -1,0 +1,22 @@
+==================================================
+   LIFE FUNDS FINANCIAL SERVICES
+           PAYMENT RECEIPT
+==================================================
+Receipt No:     RCP-20260629003935-831B
+Date:           2026-06-29 00:39:35
+Client:         CYRUS DEVIS MUGS
+National ID:    CM0503910KNMVD
+Phone:          0706980717
+Loan Code:      LF-20260629-08A48D
+--------------------------------------------------
+Amount Paid:    UGX 1,000.00
+Payment Method: MTN Mobile Money
+--------------------------------------------------
+Applied Penalty:  UGX 0.00
+Applied Interest: UGX 1,000.00
+Applied Principal:UGX 0.00
+--------------------------------------------------
+Balance After:  UGX 17,000.00
+==================================================
+Thank you for your payment.
+==================================================

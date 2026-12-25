@@ -1,0 +1,22 @@
+==================================================
+   LIFT FUNDS FINANCIAL SERVICES
+           PAYMENT RECEIPT
+==================================================
+Receipt No:     RCP-20261029142827-8510
+Date:           2026-10-29 14:28:27
+Client:         cyrus pius
+National ID:    cmdfhghut4558
+Phone:          0706980717
+Loan Code:      LF-20261029-77E980
+--------------------------------------------------
+Amount Paid:    UGX 3,429.00
+Payment Method: MTN Mobile Money
+--------------------------------------------------
+Applied Penalty:  UGX 0.00
+Applied Interest: UGX 3,429.00
+Applied Principal:UGX 0.00
+--------------------------------------------------
+Balance After:  UGX 20,571.00
+==================================================
+Thank you for your payment.
+==================================================

@@ -1,0 +1,4 @@
+matplotlib>=3.7.0
+Pillow>=10.0.0
+# Optional: camera ID scanning (not yet available on Python 3.14+)
+# opencv-python>=4.8.0

@@ -1,0 +1,22 @@
+==================================================
+   LIFT FUNDS FINANCIAL SERVICES
+           PAYMENT RECEIPT
+==================================================
+Receipt No:     RCP-20260809003416-F57A
+Date:           2026-08-09 00:34:16
+Client:         Mary Smith
+National ID:    CM87654321
+Phone:          +256700000002
+Loan Code:      LF-TEST-002
+--------------------------------------------------
+Amount Paid:    UGX 150,000.00
+Payment Method: MTN Mobile Money
+--------------------------------------------------
+Applied Penalty:  UGX 0.00
+Applied Interest: UGX 150,000.00
+Applied Principal:UGX 0.00
+--------------------------------------------------
+Balance After:  UGX 450,000.00
+==================================================
+Thank you for your payment.
+==================================================

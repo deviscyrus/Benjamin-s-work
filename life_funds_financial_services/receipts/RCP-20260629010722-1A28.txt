@@ -1,0 +1,22 @@
+==================================================
+   LIFE FUNDS FINANCIAL SERVICES
+           PAYMENT RECEIPT
+==================================================
+Receipt No:     RCP-20260629010722-1A28
+Date:           2026-06-29 01:07:22
+Client:         CYRUS PAEL
+National ID:    CM0503910KNMVD
+Phone:          045458486465
+Loan Code:      LF-20260629-142F2E
+--------------------------------------------------
+Amount Paid:    UGX 4,500.00
+Payment Method: Visa Card
+--------------------------------------------------
+Applied Penalty:  UGX 0.00
+Applied Interest: UGX 4,500.00
+Applied Principal:UGX 0.00
+--------------------------------------------------
+Balance After:  UGX 13,500.00
+==================================================
+Thank you for your payment.
+==================================================
